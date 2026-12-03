@@ -1,8 +1,8 @@
 {
-  "last_updated_utc": "2026-12-02T06:12:37Z",
-  "last_updated_helsinki": "2026-12-02T08:12:37+02:00",
-  "refresh_number": 345,
-  "refresh_slot_utc": "06:12",
+  "last_updated_utc": "2026-12-03T10:44:04Z",
+  "last_updated_helsinki": "2026-12-03T12:44:04+02:00",
+  "refresh_number": 346,
+  "refresh_slot_utc": "10:44",
   "api_status": "ok",
   "github": {
     "login": "ake123",
@@ -20,7 +20,7 @@
       "language": null,
       "stars": 0,
       "forks": 0,
-      "pushed_at": "2026-12-02T01:48:09Z"
+      "pushed_at": "2026-12-03T06:44:11Z"
     },
     {
       "name": "aki",
@@ -29,7 +29,7 @@
       "language": "JavaScript",
       "stars": 0,
       "forks": 0,
-      "pushed_at": "2026-12-01T05:14:38Z"
+      "pushed_at": "2026-12-02T06:13:05Z"
     },
     {
       "name": "heritageRAG-report",
