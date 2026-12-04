@@ -1,8 +1,8 @@
 {
-  "last_updated_utc": "2026-12-04T08:41:37Z",
-  "last_updated_helsinki": "2026-12-04T10:41:37+02:00",
-  "refresh_number": 347,
-  "refresh_slot_utc": "08:41",
+  "last_updated_utc": "2026-12-04T17:28:46Z",
+  "last_updated_helsinki": "2026-12-04T19:28:46+02:00",
+  "refresh_number": 348,
+  "refresh_slot_utc": "17:28",
   "api_status": "ok",
   "github": {
     "login": "ake123",
@@ -14,6 +14,15 @@
   },
   "repositories": [
     {
+      "name": "aki",
+      "description": "https://ake123.github.io/aki/",
+      "url": "https://github.com/ake123/aki",
+      "language": "JavaScript",
+      "stars": 0,
+      "forks": 0,
+      "pushed_at": "2026-12-04T08:42:06Z"
+    },
+    {
       "name": "ake123",
       "description": "Open-source project",
       "url": "https://github.com/ake123/ake123",
@@ -21,15 +30,6 @@
       "stars": 0,
       "forks": 0,
       "pushed_at": "2026-12-04T07:39:24Z"
-    },
-    {
-      "name": "aki",
-      "description": "https://ake123.github.io/aki/",
-      "url": "https://github.com/ake123/aki",
-      "language": "JavaScript",
-      "stars": 0,
-      "forks": 0,
-      "pushed_at": "2026-12-03T10:44:33Z"
     },
     {
       "name": "heritageRAG-report",
